@@ -5,6 +5,9 @@ import datetime
 import math
 import re
 
+from dsa_kit import *
+
+
 import pandas as pd
 
 
@@ -196,3 +199,7 @@ class Practice:
         """Alias for score(), matching your previous assessment."""
 
         return self.score()
+def q(query_str):
+    """Shorthand function to run a SQL query and return a DataFrame directly."""
+    from db.dataraflow_db import run_query
+    return run_query(query_str)
